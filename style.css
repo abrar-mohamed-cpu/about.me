@@ -1,0 +1,106 @@
+/* Reset بسيط */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* خلفية الموقع */
+body {
+  background: linear-gradient(135deg, #f8f9ff, #e0e7ff);
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+header a {
+  text-decoration: none;
+  background: #6c63ff;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 8px;
+}
+
+/* Hero Section */
+section:first-of-type {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #6c63ff, #a084ee);
+  color: white;
+  padding: 30px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+}
+
+section:first-of-type img {
+  border-radius: 50%;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: white;
+  color: #6c63ff;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* باقي السكاشن */
+section {
+  margin-bottom: 30px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* العناوين */
+h2 {
+  margin-bottom: 15px;
+  color: #6c63ff;
+}
+
+/* Skills */
+ul {
+  list-style: none;
+}
+
+ul li {
+  background: #eee;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Projects */
+section div {
+  margin-bottom: 15px;
+  padding: 15px;
+  background: #f3f4ff;
+  border-radius: 10px;
+}
+
+/* Contact */
+section p {
+  margin-bottom: 8px;
+}
+
+/* Hover Effects */
+button:hover {
+  background: #ddd;
+}
+
+header a:hover {
+  background: #574fd6;
+}
